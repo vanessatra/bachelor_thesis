@@ -11,8 +11,8 @@ fit2_e <- easybgm::easybgm(
   type = "ordinal",
   package = "bgms",
   edge_prior = sbm_prior(
-    alpha = 1, beta = 1,
-    alpha_between = 1, beta_between = 1,
+    alpha = 8, beta = 1,
+    alpha_between = 1, beta_between = 8,
     dirichlet_alpha = 1,
     lambda = 2
   ),
